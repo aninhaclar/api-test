@@ -1,0 +1,147 @@
+{
+  "shows": [
+    {
+      "title": "Gustavo Mioto",
+      "location": "São Paulo",
+      "date": "2025-12-15",
+      "ticketsSold": 4000,
+      "id": "2"
+    },
+    {
+      "title": "Gustavo Mioto",
+      "location": "São Paulo",
+      "date": "2025-12-15",
+      "ticketsSold": 4000,
+      "id": "3"
+    },
+    {
+      "title": "Gustavo Miojo",
+      "location": "São Gonçalo",
+      "date": "2026-12-15",
+      "ticketsSold": 4000,
+      "id": "4"
+    },
+    {
+      "id": "5311"
+    },
+    {
+      "id": "699e",
+      "title": "Gustavo Mioto",
+      "location": "São Paulo",
+      "date": "2025-12-15",
+      "ticketsSold": 4000
+    },
+    {
+      "id": "01d3",
+      "title": "Gustavo Mioto",
+      "location": "São Paulo",
+      "date": "2025-12-15",
+      "ticketsSold": 4000
+    },
+    {
+      "id": "22cc",
+      "title": "Gustavo Mioto",
+      "location": "São Paulo",
+      "date": "2025-12-15",
+      "ticketsSold": 4000
+    },
+    {
+      "id": "1aab",
+      "title": "Gustavo Mioto",
+      "location": "São Paulo",
+      "date": "2025-12-15",
+      "ticketsSold": 4000
+    },
+    {
+      "id": "d5af",
+      "title": "Gustavo Mioto",
+      "location": "São Paulo",
+      "date": "2025-12-15",
+      "ticketsSold": 4000
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "Djavan sempre emociona com suas letras!",
+      "showId": null
+    },
+    {
+      "id": "2",
+      "text": "Delacruz trouxe uma energia incrível ao palco.",
+      "showId": "2"
+    },
+    {
+      "id": "3",
+      "text": "Jorge e Mateus arrasaram no sertanejo!",
+      "showId": "3"
+    },
+    {
+      "id": "4",
+      "text": "Ana Castela tem uma voz poderosa e única.",
+      "showId": "4"
+    },
+    {
+      "id": "5",
+      "text": "Luan Santana entregou um show inesquecível!",
+      "showId": null
+    }
+  ],
+  "artists": [
+    {
+      "id": "a1",
+      "name": "Djavan",
+      "genre": "MPB",
+      "members": 1,
+      "songs": [
+        "Oceano",
+        "Flor de Lis",
+        "Meu Bem Querer"
+      ]
+    },
+    {
+      "id": "a2",
+      "name": "Delacruz",
+      "genre": "MPB",
+      "members": 1,
+      "songs": [
+        "Sunshine",
+        "Pés no Chão",
+        "Cigana"
+      ]
+    },
+    {
+      "id": "a3",
+      "name": "Jorge e Mateus",
+      "genre": "Sertanejo",
+      "members": 2,
+      "songs": [
+        "Duas Metades",
+        "Amo Noite e Dia",
+        "Propaganda"
+      ]
+    },
+    {
+      "id": "a4",
+      "name": "Ana Castela",
+      "genre": "Sertanejo ",
+      "members": 1,
+      "songs": [
+        "Boiadeira",
+        "Fronteir",
+        "Tô voltando"
+      ]
+    },
+    {
+      "id": "a5",
+      "name": "Luan Santana",
+      "genre": "Sertanejo",
+      "members": 1,
+      "songs": [
+        "Meteoro",
+        "Escreve Aí",
+        "Sofazinho"
+      ]
+    }
+  ]
+}
